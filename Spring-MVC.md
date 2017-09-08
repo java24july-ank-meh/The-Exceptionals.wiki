@@ -1,2 +1,2 @@
-# SpringMVC
+# Spring MVC
 To handle HTTP requests from the front-end of our application we used the DispatcherServlet provided by Spring MVC to delegate requests to our rest controllers. Upon receiving a request the controller makes the appropriate calls to our service classes to fulfil the request and return the appropriate response.
