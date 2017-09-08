@@ -14,3 +14,4 @@ In the above diagram, the work flow for Oauth2 with Slack is displayed. To begin
 * [channels.rename](https://api.slack.com/methods/channels.rename): method used to rename a channel
 * [chat.postMessage](https://api.slack.com/methods/chat.postMessage): method used to send a message to a channel
 * [users.list](https://api.slack.com/methods/users.list): method used to find a user's Slack id
+* [users.admin.invite](https://github.com/ErikKalkoken/slackApiDoc/blob/master/users.admin.invite.md) : method used to invite a user to the Slack Team
